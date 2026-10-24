@@ -1,0 +1,129 @@
+{
+  "title": "Sayan Style Showcase",
+  "duration": 8,
+  "shots": [
+    {
+      "id": "s001",
+      "start": 0,
+      "end": 2,
+      "line": "A colorful room",
+      "scene": "room",
+      "set": "room",
+      "bars": "none",
+      "in": {
+        "type": "cut",
+        "dur": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "pop",
+          "gain": -13
+        }
+      ],
+      "params": {
+        "mode": "room"
+      }
+    },
+    {
+      "id": "s002",
+      "start": 2,
+      "end": 3.3,
+      "line": "An unexpected idea",
+      "scene": "face",
+      "set": "face",
+      "bars": "none",
+      "in": {
+        "type": "zoom",
+        "dur": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "boing",
+          "gain": -13
+        }
+      ],
+      "params": {
+        "mode": "face"
+      }
+    },
+    {
+      "id": "s003",
+      "start": 3.3,
+      "end": 5.1,
+      "line": "Every object moves",
+      "scene": "kitchen",
+      "set": "kitchen",
+      "bars": "none",
+      "in": {
+        "type": "whip",
+        "dur": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.35,
+          "name": "furniture_slide",
+          "gain": -13
+        }
+      ],
+      "params": {
+        "mode": "kitchen"
+      }
+    },
+    {
+      "id": "s004",
+      "start": 5.1,
+      "end": 6.6,
+      "line": "A new perspective",
+      "scene": "overhead",
+      "set": "overhead",
+      "bars": "none",
+      "in": {
+        "type": "iris",
+        "dur": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "swish",
+          "gain": -13
+        }
+      ],
+      "params": {
+        "mode": "overhead"
+      }
+    },
+    {
+      "id": "s005",
+      "start": 6.6,
+      "end": 8,
+      "line": "A little surprise",
+      "scene": "reaction",
+      "set": "reaction",
+      "bars": "none",
+      "in": {
+        "type": "cut",
+        "dur": 0.22
+      },
+      "sfx": [
+        {
+          "at": 0.12,
+          "name": "wood_thud",
+          "gain": -13
+        }
+      ],
+      "params": {
+        "mode": "reaction"
+      }
+    }
+  ],
+  "music": [
+    {
+      "start": 0,
+      "end": 8,
+      "mood": "playful",
+      "intensity": 0.36
+    }
+  ]
+}
